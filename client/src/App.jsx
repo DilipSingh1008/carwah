@@ -1,5 +1,6 @@
 import React from "react";
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import { SpeedInsights } from "@vercel/speed-insights/react";
 import Header from "./components/Header"; // Header import karna mat bhoolna
 import Home from "./pages/Home";
 import Services from "./pages/Services";
@@ -21,6 +22,7 @@ export default function App() {
           <Route path="/contact" element={<Contact />} />
         </Routes>
       </div>
+      <SpeedInsights />
     </Router>
   );
 }
